@@ -1,0 +1,32 @@
+[
+  {
+    "id": "q1",
+    "question": "POL-PROC-004 规定单笔采购达到多少金额必须经财务与 CFO 会签？",
+    "gold_doc_ids": ["pol-proc-004-laptop-procurement"]
+  },
+  {
+    "id": "q2",
+    "question": "批量采购默认的笔记本电脑型号和参考单价是多少？",
+    "gold_doc_ids": ["it-asset-std-02-hardware-catalog", "pol-proc-004-laptop-procurement"]
+  },
+  {
+    "id": "q3",
+    "question": "Lenovo 授权总代的供应商编码是什么？能否直接用于创建 PO？",
+    "gold_doc_ids": ["vnd-onb-03-vendor-onboarding"]
+  },
+  {
+    "id": "q4",
+    "question": "ACME 账户的信用等级和客户成功经理是谁？",
+    "gold_doc_ids": ["crm-account-acme"]
+  },
+  {
+    "id": "q5",
+    "question": "P1 生产事件的响应和解决时限，以及升级工具是什么？",
+    "gold_doc_ids": ["ticket-sla-01"]
+  },
+  {
+    "id": "q6",
+    "question": "为什么 50 台 ThinkPad T14 的采购订单不能自动写入 ERP？",
+    "gold_doc_ids": ["fin-po-control-07", "pol-proc-004-laptop-procurement"]
+  }
+]
