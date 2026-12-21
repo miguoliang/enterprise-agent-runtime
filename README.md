@@ -1,5 +1,9 @@
 # Enterprise Agent Runtime
 
+[![CI](https://github.com/miguoliang/enterprise-agent-runtime/actions/workflows/ci.yml/badge.svg)](https://github.com/miguoliang/enterprise-agent-runtime/actions/workflows/ci.yml)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 生产级企业 AI Agent 平台参考实现：多 Agent 编排与持久化执行、MCP 工具与安全合规、混合检索与自动评测、模型网关与成本治理、可运行的 FastAPI / CLI。
 
 默认 **离线 Mock 模式**，无需任何 API Key。
@@ -89,6 +93,10 @@ python scripts/run_demo.py
 python scripts/run_eval.py --out reports
 pytest -q
 ```
+
+一次实际本地运行（demo 全链路 + 评测 MRR **0.917 → 1.000** + **32 passed**）：
+
+![Offline mock demo, hybrid RAG eval (MRR 0.917 to 1.000), and 32 passing tests](docs/assets/offline-run.png)
 
 启动 API：
 
